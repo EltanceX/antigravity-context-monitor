@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-context-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time context window usage monitor MCP App plugin for Antigravity",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "install-plugin": "node scripts/install.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "latest",
+    "@modelcontextprotocol/sdk": "latest",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0",
+    "zod": "^4.2.0"
+  }
+}

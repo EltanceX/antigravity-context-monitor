@@ -1,0 +1,12 @@
+{
+  "name": "context-monitor",
+  "displayName": "Context Monitor",
+  "version": "1.0.0",
+  "description": "Real-time context window usage dashboard in the auxiliary side pane, tracking token occupancy, cache hit rate, and per-step context growth.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Context Monitor side pane to inspect current token usage",
+    "Check how much of the context window this conversation is using",
+    "Show the token growth breakdown for my recent turns"
+  ]
+}
